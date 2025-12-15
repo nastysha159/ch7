@@ -135,8 +135,6 @@ static void ProcessWaveletBasis(const std::string& outputDirectory,
 int main()
 {
     using namespace SignalProcessing;
-
-    // Ваши значения
     const int n = 9;
     const int N = 1 << n; // 2^9 = 512
 
@@ -200,4 +198,5 @@ int main()
     std::cout << "    " << 3 * N / 4 << " < j ≤ " << N << " : A + B*cos(2π*w2*j/N)" << std::endl;
 
     return 0;
+
 }
